@@ -5,7 +5,7 @@ This is a brief "how-to" guide for the SQLMapper module.  For starters, this mod
 
 # To use SQLMapper: #
 
-1. Simply right-click on any request to bring up the usual Burp popup-menu.  A new menu option should be available called "Send to SQLMapper (request)".  Selecting this will bring you over to the SQLMapper tab with your command pre-populated with reasonable defaults.
+1. Simply right-click on any requering up the usual Burp popup-menu.  A new menu option should be available called "Send to SQLMapper (request)".  Selecting this will bring you over to the SQLMapper tab with your command pre-populated with reasonable defaults.
 
 2. Use the configuration screen to select any additional options.  Note that this tool will not prevent you from selecting combinations of options that won't work.  Please read the sqlmap help (i.e. sqlmap --help) to better understand the options available.
 
